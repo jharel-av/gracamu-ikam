@@ -6,7 +6,7 @@
     <!-- 1. HERO SECTION: CAFICULTURA REGENERATIVA Y BIOECONOMÍA CIRCULAR         -->
     <!-- ========================================================================= -->
     <section id="inicio" class="relative pt-12 pb-24 md:pt-20 md:pb-32 overflow-hidden bg-gradient-to-b from-[#1a4330] via-[#1f4f39] to-[#163828]">
-        
+
         <!-- Textura fotográfica de granos de café de fondo combinada con la selva verde viva -->
         <div class="absolute inset-0 pointer-events-none overflow-hidden">
             <div class="absolute inset-0 bg-cover bg-center opacity-60 mix-blend-luminosity filter brightness-110 contrast-125 scale-105" style="background-image: url('{{ asset('images/brand/coffee-bg.jpg') }}');"></div>
@@ -19,10 +19,10 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
+
                 <!-- Columna Izquierda: Mensaje y Titular -->
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                    
+
                     <!-- Badges Institucionales con toque café tostado -->
                     <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2">
                         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#214e38] text-[#4ade80] border border-[#3f8e65] shadow-sm">
@@ -90,7 +90,7 @@
                     <div class="relative w-full max-w-md">
                         <!-- Aro decorativo resplandeciente -->
                         <div class="absolute inset-0 rounded-3xl bg-gradient-to-tr from-[#3b7f5d] via-[#d4a737] to-[#42251a] opacity-35 blur-xl"></div>
-                        
+
                         <div class="relative bg-gradient-to-b from-[#214e38] via-[#204b34] to-[#1a120c] border border-[#d4a737]/35 rounded-3xl p-8 shadow-2xl text-center space-y-6">
                             <!-- Logo Centrado -->
                             <div class="relative inline-block mx-auto">
@@ -102,8 +102,8 @@
                                     EL FRUTO INTEGRAL
                                 </h3>
                                 <p class="text-xs text-[#d7c8be] leading-relaxed">
-                                    <span class="text-[#d4a737] font-semibold">GRA</span>no (20%) + 
-                                    <span class="text-[#e2be5c] font-semibold">CA</span>scara (50%) + 
+                                    <span class="text-[#d4a737] font-semibold">GRA</span>no (20%) +
+                                    <span class="text-[#e2be5c] font-semibold">CA</span>scara (50%) +
                                     <span class="text-[#4ade80] font-semibold">MU</span>cílago (30%)
                                 </p>
                             </div>
@@ -141,7 +141,7 @@
     <!-- ========================================================================= -->
     <section id="problema" class="py-20 bg-[#163828] border-t border-[#3b7f5d]/50 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
+
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
                 <span class="text-xs font-bold uppercase tracking-widest text-[#d4a737]">Diagnóstico Regional Oficial</span>
                 <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">
@@ -155,7 +155,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12">
                 <!-- Infografía de Cifras del Ecosistema Cafetalero (image5.png) -->
                 <div class="lg:col-span-4 bg-[#1c4430] p-5 rounded-3xl border border-[#3b7f5d]/60 text-center space-y-4 shadow-xl">
-                    <img src="{{ asset('images/extracted_pptx/image5.png') }}" alt="Radiografía y Cifras del Ecosistema Cafetalero en Amazonas" class="w-full max-h-96 object-contain rounded-xl mx-auto">
+                    <img src="{{ asset('images/extracted_pptx/image5.png') }}" alt="Radiografía y Cifras del Ecosistema Cafetalero en Amazonas" class="max-h-96 object-contain rounded-3xl mx-auto">
                     <div class="text-left space-y-1 border-t border-[#3b7f5d]/60 pt-3">
                         <span class="text-xs font-bold text-[#d4a737] uppercase tracking-wider block">Zona de Intervención:</span>
                         <p class="text-xs text-[#d6ece0]">
@@ -166,7 +166,7 @@
 
                 <!-- Grid de las 3 Problemáticas -->
                 <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
-                    
+
                     <!-- Tarjeta 1: Agroquímicos y EUDR -->
                     <div class="bg-gradient-to-b from-[#214e38] to-[#1a412e] p-6 rounded-2xl border border-[#3b7f5d]/60 hover:border-[#85222f] transition-all space-y-3 relative group shadow-lg">
                         <div class="w-10 h-10 rounded-xl bg-[#631a23]/30 text-[#e95a6c] flex items-center justify-center font-bold text-sm border border-[#631a23]/50">
@@ -243,7 +243,7 @@
     <!-- ========================================================================= -->
     <section id="solucion" class="py-24 bg-gradient-to-b from-[#163828] via-[#1c4834] to-[#163828] relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
+
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
                 <span class="text-xs font-bold uppercase tracking-widest text-[#d4a737]">Ingeniería y Modelado Funcional</span>
                 <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">
@@ -257,7 +257,7 @@
             <!-- GALERÍA DE MODELOS Y FOTOS REALES DEL PROTOTIPO -->
             <div class="mb-16">
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    
+
                     <!-- 1: Render 3D en Parcela (image13.png) -->
                     <div class="bg-gradient-to-b from-[#214e38] to-[#1a412e] rounded-3xl p-5 border border-[#3b7f5d]/60 hover:border-[#d4a737] transition-all space-y-3 shadow-xl group">
                         <div class="overflow-hidden rounded-2xl bg-[#163828] h-56 flex items-center justify-center">
@@ -328,7 +328,7 @@
 
             <!-- Ficha Técnica con los 4 Módulos de Ingeniería -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 text-justify">
-                
+
                 <div class="p-5 rounded-2xl bg-[#1e4834]/90 border border-[#3b7f5d]/60 flex items-start gap-4">
                     <div class="w-10 h-10 rounded-xl bg-[#2e170e] text-[#d4a737] flex-shrink-0 flex items-center justify-center font-bold text-sm border border-[#593223]">
                         1
@@ -387,7 +387,7 @@
     <!-- ========================================================================= -->
     <section id="modelo-gracamu" class="py-20 bg-[#163828] border-t border-[#3b7f5d]/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-justify">
-            
+
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
                 <span class="text-xs font-bold uppercase tracking-widest text-[#d4a737]">Aprovechamiento Integral de Biomasa</span>
                 <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">
@@ -399,7 +399,7 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
+
                 <!-- GRA: GRANO (Con toque cálido de grano de café) -->
                 <div class="bg-gradient-to-b from-[#214e38] to-[#1a140d] rounded-3xl p-6 border border-[#593223]/60 hover:border-[#d4a737] transition-all space-y-4 shadow-xl">
                     <div class="flex items-center justify-between">
@@ -466,14 +466,14 @@
     <!-- 5. COSMOVISIÓN: NÚGKUI Y LA SELVA IKAM                                   -->
     <!-- ========================================================================= -->
     <section id="cultura" class="py-24 bg-gradient-to-b from-[#163828] via-[#1e4632] to-[#163828] relative overflow-hidden border-t border-[#3b7f5d]/50">
-        
+
         <!-- Textura de fondo sutil con granos de café -->
         <div class="absolute inset-0 pointer-events-none opacity-15 bg-cover bg-center mix-blend-overlay filter brightness-110" style="background-image: url('{{ asset('images/brand/coffee-bg.jpg') }}');"></div>
 
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            
+
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-                
+
                 <!-- Ilustración NÚGKUI (image17.png) -->
                 <div class="lg:col-span-5 text-center">
                     <div class="relative inline-block bg-gradient-to-b from-[#214e38] to-[#1a412e] p-4 rounded-3xl border border-[#d4a737]/40 shadow-2xl">
@@ -517,7 +517,7 @@
     <!-- ========================================================================= -->
     <section id="equipo" class="py-24 bg-[#163828] border-t border-[#3b7f5d]/50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
+
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
                 <span class="text-xs font-bold uppercase tracking-widest text-[#d4a737]">Comunidad de Investigación y Emprendimiento</span>
                 <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">
@@ -531,7 +531,7 @@
             <!-- DIRECCIÓN INSTITUCIONAL E INCUBADORA STARTUP -->
             <div class="max-w-5xl mx-auto mb-16">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    
+
                     <!-- Director General IDEX -->
                     <div class="bg-gradient-to-b from-[#214e38] to-[#1a412e] rounded-3xl p-6 sm:p-7 border-2 border-[#3b7f5d]/80 hover:border-[#d4a737]/60 shadow-2xl flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left transition-all">
                         <img src="{{ asset('images/team/director-mario-torrejon.jpg') }}" alt="Director Dr. Mario Y. Torrejón Arellanos" class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl object-cover object-top border-2 border-[#d4a737] shadow-lg flex-shrink-0">
@@ -582,7 +582,7 @@
                 </div>
 
                 <div id="docentesCarousel" class="flex md:grid md:grid-cols-4 gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar pb-4">
-                    
+
                     <!-- Docente 1: Otto Mori -->
                     <div class="w-[82vw] sm:w-[300px] md:w-auto shrink-0 snap-center bg-gradient-to-b from-[#214e38] to-[#1a412e] rounded-2xl p-5 border border-[#3b7f5d]/60 hover:border-[#d4a737]/60 transition-all text-center space-y-3 group shadow-lg flex flex-col justify-between">
                         <div class="space-y-3">
@@ -659,7 +659,7 @@
                 </div>
 
                 <div id="estudiantesCarousel" class="flex md:grid md:grid-cols-5 gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar pb-4">
-                    
+
                     <!-- Estudiante 1: Anderson Santiago -->
                     <div class="w-[82vw] sm:w-[280px] md:w-auto shrink-0 snap-center bg-gradient-to-b from-[#214e38] to-[#1a412e] rounded-2xl p-5 border border-[#3b7f5d]/60 hover:border-[#d4a737] transition-all text-center space-y-3.5 shadow-xl group flex flex-col justify-between">
                         <div class="space-y-3">
@@ -747,7 +747,7 @@
     <span id="encuesta" class="sr-only"></span>
     <section id="contacto" class="py-24 bg-gradient-to-b from-[#122b1e] via-[#173b28] to-[#0e2418] border-t border-[#3b7f5d]/50 relative">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            
+
             <!-- TARJETA DESTACADA: ENCUESTA OFICIAL GOOGLE FORMS (Verde esmeralda con centro tostado café) -->
             <div class="mb-14 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#214e38] via-[#241710] to-[#224231] border-2 border-[#d4a737]/50 shadow-2xl relative overflow-hidden">
                 <div class="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-[#d4a737]/10 blur-2xl pointer-events-none"></div>
@@ -784,7 +784,7 @@
 
             <!-- Formulario de Comunicación Directa -->
             <div class="bg-gradient-to-b from-[#214e38] to-[#1a412e] p-8 sm:p-10 rounded-3xl border border-[#3b7f5d]/70 shadow-2xl">
-                
+
                 <form id="contactForm" class="space-y-6" onsubmit="return false;">
                     <div class="border-b border-[#3b7f5d]/70 pb-3">
                         <h4 class="text-sm font-display font-bold text-[#d4a737] uppercase tracking-wider">
